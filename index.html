@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0e1130">
+<meta name="description" content="متخصص و فعال حوزه روان‌شناسی با سابقه فعالیت در زمینه علوم اعصاب، مشاوره پژوهشی و آموزش‌های تخصصی روان‌شناسی.">
+<title>فاطمه زهرا قاسمی‌فرد | روان‌شناسی و علوم اعصاب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--night:#0e1130;--w:1200px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Vazirmatn',system-ui,sans-serif;background:#080a1f;color:#14173a;line-height:1.95;overflow-x:hidden;direction:rtl;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,h4{line-height:1.5;font-weight:800;text-wrap:balance}
+:focus-visible{outline:2px solid var(--a,#7adfd0);outline-offset:3px;border-radius:4px}
+.container{max-width:var(--w);margin:0 auto;padding:0 clamp(20px,4vw,40px);position:relative;z-index:1}
+
+/* themes */
+.paper{--bg:#e8ecf5;--t:#14173a;--m:#555b7e;--a:#4a4db5;--ln:rgba(20,23,58,.16);--fr:#fff}
+.paper.lt{--bg:#f5f7fb}
+.dark{--bg:#0e1130;--t:#e8ecf5;--m:#9aa1c4;--a:#7adfd0;--ln:rgba(232,236,245,.15);--fr:#f3f5fa}
+.dark.d2{--bg:#141848}
+.sec{position:relative;padding:clamp(100px,12vw,160px) 0 clamp(72px,9vw,120px);border-radius:44px 44px 0 0;margin-top:-44px;background:var(--bg);color:var(--t)}
+.sec.paper::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:.5;pointer-events:none;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .3 0 0 0 0 .5 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* section heads */
+.sh{margin-bottom:clamp(40px,6vw,76px);max-width:820px}
+.sh h2,.cf-left h2,.ci-text h2{font-size:clamp(2.1rem,4.8vw,3.8rem);font-weight:800;line-height:1.4}
+.accent{color:var(--a);font-weight:300}
+.sh::after{content:"";display:block;width:84px;height:3px;margin-top:22px;border-radius:3px;background:linear-gradient(to left,var(--a),transparent)}
+.eyebrow{font-weight:600;font-size:.9rem;color:var(--a);margin-bottom:6px}
+.eyebrow:empty{display:none}
+
+/* header */
+header{position:fixed;inset:14px 0 auto;z-index:100;display:flex;justify-content:center;padding:0 14px;pointer-events:none}
+.nav-wrap{pointer-events:auto;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:20px;width:min(1240px,100%);padding:8px 22px 8px 12px;color:#e8ecf5}
+.nav-wrap::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:99px;background:rgba(14,17,48,.5);backdrop-filter:blur(14px) saturate(1.3);border:1px solid rgba(232,236,245,.14);transition:background .3s}
+header.sc .nav-wrap::before{background:rgba(14,17,48,.9)}
+.logo{position:relative;z-index:3;display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;white-space:nowrap}
+.logo img{height:36px;width:auto;border-radius:50%}
+nav ul{display:flex;gap:2px;font-size:13px;font-weight:500}
+nav a{display:block;padding:6px 13px;border-radius:99px;color:#aab1d4;transition:color .25s,background .25s}
+nav a:hover{color:#fff}
+nav a.active{color:#0e1130;background:#7adfd0;font-weight:700}
+.burger{display:none;position:relative;z-index:3;width:40px;height:40px;background:none;border:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{width:22px;height:2px;background:#e8ecf5;transition:transform .3s,opacity .3s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prog{position:fixed;top:0;inset-inline:0;height:3px;background:linear-gradient(to left,#7adfd0,#7e82ff);transform-origin:right;transform:scaleX(0);z-index:101}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:130px 0 150px;overflow:hidden;background:radial-gradient(60% 55% at 12% 45%,rgba(122,223,208,.11),transparent 65%),radial-gradient(55% 60% at 88% 15%,rgba(110,114,255,.22),transparent 65%),var(--bg);color:var(--t)}
+.wave{position:absolute;inset-inline:0;top:50%;width:100%;height:46%;transform:translateY(-50%);pointer-events:none;color:#7adfd0}
+.wave path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;opacity:.55;filter:drop-shadow(0 0 6px rgba(122,223,208,.7));animation:draw 3.6s var(--ease) .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(3.1rem,8.4vw,7rem);line-height:1.2;margin-bottom:24px}
+.hero h1 .hi{display:block;font-weight:800}
+.hero h1 .hi+.hi{font-weight:300;background:linear-gradient(100deg,#7adfd0,#9ea2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h2{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;font-size:clamp(1.05rem,2vw,1.4rem);font-weight:500;margin-bottom:22px}
+.hero h2 .accent{font-weight:400}
+.hero-text>p{max-width:520px;color:var(--m);font-size:1.05rem}
+.portrait{position:relative;max-width:400px;width:100%;margin-inline:auto}
+.portrait::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border:1px solid var(--a);border-radius:999px 999px 30px 30px;opacity:.55;animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.arch{position:relative;border-radius:999px 999px 30px 30px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(160deg,#252a6b,#10143a);border:1px solid var(--ln)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.cue{position:absolute;bottom:32px;left:50%;width:22px;height:56px;margin-left:-11px;border:1px solid var(--ln);border-radius:99px}
+.cue::after{content:"";position:absolute;top:8px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--a);animation:cue 2s var(--ease) infinite}
+@keyframes cue{60%{transform:translateY(28px);opacity:0}100%{opacity:0}}
+
+/* shared image frame */
+.fr{margin:0;background:var(--fr);padding:10px;border-radius:8px;box-shadow:0 22px 44px -24px rgba(8,10,40,.55);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.fr img,.hn>img{width:100%;height:auto;border-radius:3px}
+img.z{cursor:zoom-in}
+
+/* events */
+.ev-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,4vw,52px) clamp(20px,3vw,36px);align-items:start}
+.ev{grid-column:span 4}
+.ev:nth-child(1),.ev:nth-child(7){grid-column:span 7}
+.ev:nth-child(2),.ev:nth-child(6){grid-column:span 5}
+.ev:last-child{grid-column:1/-1;display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,56px);align-items:center}
+.ev:hover .fr{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 34px 56px -26px rgba(8,10,40,.6)}
+.evb{padding-top:20px}
+.ev:last-child .evb{padding-top:0}
+.ev h3{font-size:clamp(1.1rem,1.8vw,1.35rem);font-weight:700;margin-bottom:8px}
+.by{display:block;color:var(--m);font-size:.93rem}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--ln);color:var(--a);font-weight:600;font-size:.88rem}
+.meta img{width:24px;height:24px;border-radius:50%;object-fit:cover}
+.meta span+span::before{content:"";display:inline-block;width:4px;height:4px;margin-inline-end:10px;border-radius:50%;background:currentColor;vertical-align:middle;opacity:.6}
+
+/* publications */
+.pub{display:grid;grid-template-columns:1fr 210px;gap:32px;align-items:center;padding:30px 0;border-top:1px solid var(--ln);transition:padding .45s var(--ease)}
+.pub:last-child{border-bottom:1px solid var(--ln)}
+.pub:hover{padding-inline-start:20px}
+.pub:hover .fr{transform:scale(1.04)}
+.pub h3{font-size:clamp(1.2rem,2.2vw,1.65rem);font-weight:700;margin-bottom:8px}
+.pub .v{color:var(--m)}
+.pub .d{color:var(--a);font-weight:600;font-size:.93rem}
+.pub .fr{padding:6px}
+.pub .fr img{max-height:170px;object-fit:contain}
+
+/* honors */
+.hn-grid{column-width:290px;column-gap:30px}
+.hn{break-inside:avoid;margin:0 0 38px}
+.hn:hover .fr{transform:translateY(-6px);box-shadow:0 0 0 1px var(--a),0 34px 56px -26px rgba(8,10,40,.6)}
+.hn figcaption{padding:16px 4px 0}
+.hn h3{font-size:1.08rem;font-weight:700;line-height:1.75}
+.hn p{color:var(--m);font-size:.9rem;margin-top:4px}
+
+/* TRL */
+.trl-box{position:relative;overflow:hidden;padding:clamp(24px,4vw,56px);border:1px solid var(--ln);border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01))}
+.trl-box>*{position:relative;z-index:1}
+.trl-images{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px);margin-bottom:34px}
+.trl-box h3{font-size:clamp(1.3rem,2.6vw,2rem)}
+.trl-box p{color:var(--m)}
+.trl-box .ladder{position:absolute;z-index:0;inset:auto auto 0 24px;height:60%;display:flex;align-items:flex-end;gap:8px;opacity:.14}
+.ladder i{width:16px;height:calc(var(--k)*11%);border-radius:4px 4px 0 0;background:linear-gradient(var(--a),transparent)}
+
+/* products */
+.split{display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,6vw,96px);align-items:start}
+.split .sh{margin:0;position:sticky;top:110px}
+.sv{display:grid;grid-template-columns:84px 1fr;column-gap:28px;padding:34px 0;border-top:1px solid var(--ln);transition:padding .45s var(--ease)}
+.sv:last-child{border-bottom:1px solid var(--ln)}
+.sv:hover{padding-inline-start:18px}
+.service-icon{grid-row:span 2;width:84px;height:84px;display:grid;place-items:center;font-size:34px;border:1px solid var(--ln);border-radius:50%;filter:grayscale(.7)}
+.sv h3{display:flex;justify-content:space-between;align-items:center;font-size:1.4rem}
+.service-arrow{color:var(--a);transition:transform .4s var(--ease)}
+.sv:hover .service-arrow{transform:translate(-6px,-6px)}
+.sv p{color:var(--m)}
+
+/* Neurolia */
+.sec.nl{background:radial-gradient(55% 50% at 15% 25%,rgba(122,223,208,.17),transparent 70%),radial-gradient(50% 50% at 92% 88%,rgba(94,98,230,.4),transparent 70%),#080b26}
+.ci-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,7vw,100px);align-items:center}
+.ci-img{position:relative}
+.ci-img::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--a);border-radius:30px;opacity:.5}
+.ci-img img{position:relative;width:100%;height:auto;border-radius:26px}
+.ci-cert{position:absolute;z-index:2;bottom:18px;right:18px;display:flex;align-items:center;gap:8px;padding:6px 16px 6px 12px;border-radius:99px;font-size:.85rem;font-weight:600;background:rgba(14,17,48,.72);backdrop-filter:blur(10px);border:1px solid var(--ln);color:#e8ecf5}
+.ci-cert .ic{color:var(--a)}
+.ci-text h2{margin-bottom:6px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.btn{display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:16px;font:600 .95rem/1.6 inherit;text-align:start;cursor:pointer;color:var(--t);background:rgba(255,255,255,.05);border:1px solid rgba(122,223,208,.3);transition:transform .35s var(--ease),box-shadow .35s,background .35s}
+.btn::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 10px var(--a)}
+.btn:hover{transform:translateY(-3px);background:rgba(122,223,208,.1);box-shadow:0 0 0 1px var(--a),0 16px 40px -16px rgba(122,223,208,.55)}
+
+/* education */
+.edu-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,110px)}
+.edu-col h3{font-size:1.6rem;margin-bottom:30px}
+.tl{position:relative;padding-inline-start:36px}
+.tl::before{content:"";position:absolute;inset-block:10px 0;inset-inline-start:7px;width:1px;background:linear-gradient(var(--a),transparent)}
+.edu-item{position:relative;padding-bottom:36px}
+.edu-item::before{content:"";position:absolute;inset-inline-start:-36px;top:11px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--a);transition:background .3s,transform .3s}
+.edu-item:hover::before{background:var(--a);transform:scale(1.25)}
+.role{font-weight:700;font-size:1.18rem}
+.place{color:var(--m);max-width:56ch}
+
+/* contact */
+.cf-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(36px,7vw,100px);align-items:start}
+.cf-left h2{margin-bottom:34px}
+.cf-info a{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--ln);font-size:1.05rem;transition:padding .35s var(--ease)}
+.cf-info a:hover{padding-inline-start:10px}
+.ic{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--a);display:grid;place-items:center;color:var(--a);transition:background .3s,color .3s}
+.ic svg{width:20px;height:20px}
+.cf-info a:hover .ic{background:var(--a);color:var(--bg)}
+.cf-form{display:grid;gap:22px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cf-form input,.cf-form textarea{width:100%;padding:14px 4px;font:inherit;color:var(--t);background:transparent;border:0;border-bottom:1px solid var(--ln);border-radius:0;transition:border-color .3s,box-shadow .3s}
+.cf-form textarea{min-height:150px;resize:vertical}
+.cf-form input::placeholder,.cf-form textarea::placeholder{color:var(--m)}
+.cf-form input:focus,.cf-form textarea:focus{outline:0;border-color:var(--a);box-shadow:0 1px 0 var(--a)}
+.go{justify-self:start;padding:15px 34px;border:0;border-radius:99px;font:700 1rem inherit;cursor:pointer;color:#0e1130;background:var(--a);transition:transform .35s var(--ease),box-shadow .35s}
+.go:hover{transform:translateY(-3px);box-shadow:0 14px 34px -12px rgba(122,223,208,.7)}
+
+/* footer */
+footer{position:relative;margin-top:-44px;padding:110px 0 36px;border-radius:44px 44px 0 0;background:#080a1f;color:#aab1d4;--a:#7adfd0}
+.ft{display:grid;grid-template-columns:1.1fr 1.1fr 1.3fr 1.5fr;gap:40px;padding-bottom:56px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer li{padding:3px 0;font-size:.93rem}
+footer a{transition:color .25s}
+footer a:hover{color:#7adfd0}
+.nlt{display:flex;border-bottom:1px solid rgba(232,236,245,.25)}
+.nlt input{flex:1;min-width:0;padding:12px 0;background:none;border:0;color:#fff;font:inherit}
+.nlt input:focus{outline:0}
+.nlt button{width:40px;border:0;background:none;color:#7adfd0;font-size:1.2rem;cursor:pointer}
+.fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid rgba(232,236,245,.12);font-size:.85rem}
+.fbot a{margin-inline-start:20px}
+
+/* download button */
+.abstract-btn{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 18px;border:1px solid var(--a);border-radius:99px;color:var(--a);font-weight:600;font-size:.88rem;line-height:1.7;transition:background .3s,color .3s,transform .35s var(--ease)}
+.abstract-btn svg{width:16px;height:16px;transition:transform .35s var(--ease)}
+.abstract-btn:hover{background:var(--a);color:var(--bg);transform:translateY(-2px)}
+.abstract-btn:hover svg{transform:translateY(2px)}
+.fc a{display:flex;align-items:center;gap:12px}
+.fc .ic{width:36px;height:36px}
+.fc .ic svg{width:16px;height:16px}
+
+/* lightbox */
+dialog{border:0;background:none;color:#fff;margin:auto;max-width:min(96vw,1200px);max-height:96vh;overflow:visible;text-align:center}
+dialog::backdrop{background:rgba(6,8,28,.9);backdrop-filter:blur(8px)}
+dialog[open]{animation:zi .35s var(--ease)}
+@keyframes zi{from{opacity:0;transform:scale(.96)}}
+dialog img{max-width:100%;max-height:80vh;width:auto;margin:0 auto;border-radius:6px;background:#fff}
+dialog p{margin-top:14px;font-weight:600}
+.x{position:absolute;top:-44px;inset-inline-end:0;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;font-size:16px;cursor:pointer}
+
+/* reveal (set up by JS) */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease) var(--d,0s),transform .8s var(--ease) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media(max-width:1100px){
+  .burger{display:flex}
+  nav{position:fixed;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:#080a1f;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+  nav.mobile-open{opacity:1;visibility:visible}
+  nav ul{flex-direction:column;align-items:center;gap:6px;font-size:1.25rem}
+  nav a{padding:8px 22px}
+  .ft{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  .hero-grid,.ci-grid,.cf-grid,.edu-grid,.split{grid-template-columns:1fr}
+  .hero{padding:120px 0 120px}
+  .portrait{max-width:300px}
+  .split .sh{position:static;margin-bottom:36px}
+  .ev:nth-child(n){grid-column:span 6}
+  .ev:last-child{grid-column:1/-1;grid-template-columns:1fr}
+  .ev:last-child .evb{padding-top:20px}
+  .pub{grid-template-columns:1fr;gap:18px}
+  .pub .fr{max-width:260px}
+  .ci-img{max-width:480px}
+}
+@media(max-width:620px){
+  .sec{border-radius:28px 28px 0 0;margin-top:-28px}
+  footer{border-radius:28px 28px 0 0;margin-top:-28px}
+  .ev:nth-child(n){grid-column:1/-1}
+  .chips,.form-row,.trl-images{grid-template-columns:1fr}
+  .sv{grid-template-columns:60px 1fr;column-gap:18px}
+  .service-icon{width:60px;height:60px;font-size:26px}
+  .ft{grid-template-columns:1fr}
+  .logo{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .wave path{stroke-dashoffset:0}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+
+<!-- ================= HEADER ================= -->
+<header id="siteHeader">
+  <div class="nav-wrap">
+    <div class="logo"><img src="a13.png" alt="لوگو"> فاطمه زهرا قاسمی فرد</div>
+    <nav id="mainNav" aria-label="ناوبری اصلی">
+      <ul>
+        <li><a href="#home" class="active">خانه</a></li>
+        <li><a href="#blog">رویدادهای علمی</a></li>
+        <li><a href="#projects">مقالات و ارائه‌های علمی</a></li>
+        <li><a href="#pricing"> افتخارات و تقدیرنامه‌ها </a></li>
+        <li><a href="#trl"> TRL</a></li>
+        <li><a href="#services">محصولات </a></li>
+        <li><a href="#education"> سوابق تحصیلی و حرفه‌ای</a></li>
+        <li><a href="#rez">تماس با ما</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero dark" id="home">
+  <svg class="wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 200h150c25 0 25-70 50-70s25 110 50 110 25-40 50-40h90l14-90 16 190 16-140 12 40h110c25 0 25-50 50-50s25 50 50 50h160l12-60 14 120 12-60h150c30 0 30-80 60-80s30 80 60 80h160l12-100 16 200 14-100h120"/></svg>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1><span class="hi">فاطمه زهرا</span> <span class="hi">قاسمی فرد</span></h1>
+        <h2><span>کارشناس روان‌شناسی</span> <span class="accent">|</span> <span>کارشناسی ارشد روان‌شناسی بالینی</span></h2>
+        <p>متخصص و فعال حوزه روان‌شناسی با سابقه فعالیت در زمینه علوم اعصاب، مشاوره پژوهشی و آموزش‌های تخصصی روان‌شناسی.</p>
+        <div class="hero-ctas"></div>
+      </div>
+      <div class="portrait">
+        <div class="arch"><!--<img class="z" src="a12.png" alt="فاطمه زهرا قاسمی فرد">--></div>
+      </div>
+    </div>
+  </div>
+  <a class="cue" href="#blog" aria-label="ادامه"></a>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section class="sec paper blog" id="blog">
+  <div class="container">
+    <div class="sh"><div class="eyebrow"></div>
+      <h2>دوره‌ها، کارگاه‌ها  <span class="accent">و رویدادهای علمی </span></h2>
+    </div>
+    <div class="ev-grid">
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r1.jpg" alt="وبینار مغز من و برنامه‌ریزی" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>وبینار آموزشی «مغز من و برنامه‌ریزی»</h3>
+          <span class="by">مدرسان: دکتر حامد اختیاری، دکتر تارا رضاپور و پوریا سعادت</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>۳ ساعت</span><span>۱۵ اسفند ۱۴۰۲</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r2.jpg" alt="کارگاه اهمال‌کاری" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>کارگاه آموزشی «اهمال‌کاری؛ از تعویق تا انجام»</h3>
+          <span class="by">برگزارکننده: انجمن علمی دانشجویی مغز و شناخت دانشگاه علامه طباطبائی</span>
+          <span class="by">مدرس: دکتر دستونی / درخشان</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>مدت: ۳ ساعت</span><span>تاریخ: شهریور ۱۴۰۴</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r3.jpg" alt="کارگاه تفکر طراحی در کسب‌وکار" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>کارگاه آموزشی «تفکر طراحی در کسب‌وکار»</h3>
+          <span class="by">برگزارکننده: انجمن علمی دانشجویان اقتصاد دانشگاه شهید بهشتی</span>
+          <span class="by">شماره گواهی: ۶۹۵/۵۵-۱۴۰۴/۱۰/۰۱</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>مدت: ۳.۵ ساعت</span><span>تاریخ: ۱۵ آذر ۱۴۰۴</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r4.jpg" alt="دوره CBT و CMT" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>دوره آموزشی «CBT و CMT»</h3>
+          <span class="by">برگزارکننده: مرکز خدمات تخصصی مشاوره و روانشناسی آرامش ماندگار</span>
+          <span class="by">مدرس: محمد خاکشور</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>شناخت‌درمانی و درمان شناختی-انگیزشی</span><span>۱۵ ساعت</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r5.jpg" alt="پزشکی بازساختی" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>«چالش‌های تولید، مقررات‌گذاری و دسترسی به بازار در پزشکی بازساختی»</h3>
+          <span class="by">برگزارکننده: آکادمی پزشکی بازساختی</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>تاریخ: ۱ مرداد ۱۴۰۴</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r6.jpg" alt="سلامت مغز در دانشجویان" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>وبینار تخصصی «سلامت مغز در بزرگسالان جوان و دانشجویان»</h3>
+          <span class="by">برگزارکننده: آکادمی BioLab Science</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>مدت: ۲ ساعت</span><span>تاریخ: ۱ مرداد ۱۴۰۵</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r7.jpg" alt="وبینار مهرتان" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>وبینار آموزشی «مهرتان: مغز هوشمند، راز حفظ سلامتی»</h3>
+          <span class="by">مدرسان: دکتر حامد اختیاری، دکتر تارا رضاپور و پوریا سعادت</span>
+          <span class="by">برگزارکننده: آکادمی Brain Gym</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>۹۰ دقیقه</span><span>تاریخ: ۲۴ شهریور ۱۴۰۴</span></div></div>
+      </article>
+      <article class="ev">
+        <figure class="fr"><img class="z" src="r8.jpg" alt="دوره زبان انگلیسی پیشرفته" loading="lazy" decoding="async"></figure>
+        <div class="evb"><h3>دوره تکمیلی زبان انگلیسی – سطح پیشرفته</h3>
+          <span class="by">مدیر مؤسسه: دکتر مهدی ذوالفقاری</span>
+          <span class="by">ارزیابی: بالاتر از میانگین</span>
+          <div class="meta"><img src="a1.jpg" alt=""><span>تاریخ: ۲۳ ژانویه ۲۰۲۴</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="sec dark d2 projects" id="projects">
+  <div class="container">
+    <div class="sh"><div class="eyebrow"></div>
+      <h2>مقالات و  <span class="accent">ارائه‌های علمی</span></h2>
+    </div>
+    <div class="projects-grid">
+      <article class="pub"><div><h3>فیلترهای زیبایی و تأثیرات عصبی‌روانی</h3><p class="v">پذیرش مقاله | دومین کنفرانس بین‌المللی روانشناسی</p><p class="d">بهمن ۱۴۰۴</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="https://civilica.com/doc/2554206/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m1.jpg" alt="فیلترهای زیبایی و تأثیرات عصبی‌روانی" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>خودتنظیمی و پیشرفت تحصیلی دانش‌آموزان</h3><p class="v">پذیرش مقاله | چهارمین کنگره علمی بین‌المللی</p><p class="d">روانشناسی، علوم تربیتی و مشاوره</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="مقاله یادگیری خودتنظیمی.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m2.jpg" alt="خودتنظیمی و پیشرفت تحصیلی دانش‌آموزان" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>شیوه‌های الگویی کنترل خشم</h3><p class="v">پذیرش و ارائه شفاهی | سومین کنگره بین‌المللی امام رضا (ع) و علوم روز</p><p class="d">۷ دی ۱۴۰۲</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="(شیوه های الگویی کنترل خشم ).pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m3.jpg" alt="شیوه‌های الگویی کنترل خشم" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>نقش گلیا در تنظیم ریتم‌های شبانه‌روزی و اختلالات خواب</h3><p class="v">ارائه پوستر | چهاردهمین کنگره علوم اعصاب پایه و بالینی</p><p class="d">آذر ۱۴۰۴</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="#" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m4.jpg" alt="نقش گلیا در تنظیم ریتم‌های شبانه‌روزی و اختلالات خواب" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>معیارهای اخلاقی انتخاب همسر در روانشناسی و اسلام</h3><p class="v">پذیرش و ارائه شفاهی | پانزدهمین کنفرانس بین‌المللی پژوهش‌های دینی، حقوق و علوم تربیتی</p><p class="d">چاپ در مجموعه مقالات و نمایه‌شده در CIVILICA</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="همسر.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m5.jpg" alt="معیارهای اخلاقی انتخاب همسر در روانشناسی و اسلام" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>تروماهای کودکی و گرایش به خیانت زناشویی</h3><p class="v">ارائه شفاهی | یازدهمین کنگره ملی مهندسی برق و کامپیوتر ایران</p><p class="d">کنگره ملی مهندسی برق و کامپیوتر</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="خیانت 3.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m55.jpg" alt="تروماهای کودکی و گرایش به خیانت زناشویی" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>رمزگشایی حالت‌های شناختی-عاطفی با سیگنال EEG</h3><p class="v">پذیرش، چاپ و ارائه مقاله | کنفرانس ملی فناوری اطلاعات و هوش مصنوعی</p><p class="d">اسفند ۱۴۰۴</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="احساسات.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m6.jpg" alt="رمزگشایی حالت‌های شناختی-عاطفی با سیگنال EEG" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>سامانه هشداردهنده نوروپایا پرایم</h3><p class="v">پذیرش، چاپ و ارائه مقاله | کنفرانس ملی فناوری اطلاعات و هوش مصنوعی</p><p class="d">مرداد ۱۴۰۵</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="نورولیا پرایم.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m7.jpg" alt="سامانه هشداردهنده نوروپایا پرایم" loading="lazy" decoding="async"></figure></article>
+      <article class="pub"><div><h3>کاربرد BCI و TMS در درمان افسردگی مقاوم</h3><p class="v">پذیرش و ارائه شفاهی | هشتمین کنفرانس بین‌المللی سلامت، علوم تربیتی و روانشناسی</p><p class="d">آبان ۱۴۰۴</p>
+        <!-- TODO: لینک فایل چکیده واقعی این مقاله را جایگزین href="#" کنید -->
+        <a class="abstract-btn" href="https://civilica.com/doc/2467334/" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>دانلود مقاله</a>
+      </div><figure class="fr"><img class="z" src="m8.jpg" alt="کاربرد BCI و TMS در درمان افسردگی مقاوم" loading="lazy" decoding="async"></figure></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING (honors) ================= -->
+<section class="sec paper lt pricing" id="pricing">
+  <div class="container">
+    <div class="sh"><div class="eyebrow"></div>
+      <h2>افتخارات و <span class="accent">تقدیرنامه‌ها</span></h2>
+    </div>
+    <div class="hn-grid pricing-grid">
+      <figure class="hn"><div class="fr"><img class="z" src="t1.jpg" alt="تقدیرنامه ۱" loading="lazy" decoding="async"></div><figcaption><h3>کسب رتبه اول کشوری در تولید محتوای الکترونیکی</h3><p>مسابقه کشوری تولید محتوای الکترونیکی | ۱۴۰۳</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t2.jpg" alt="تقدیرنامه ۲" loading="lazy" decoding="async"></div><figcaption><h3>کسب رتبه برتر مشترک اول در درس‌پژوهی</h3><p>موضوع: تقویت تفکر انتقادی در دانش‌آموزان | ۱۴۰۳</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t3.jpg" alt="تقدیرنامه ۳" loading="lazy" decoding="async"></div><figcaption><h3>کسب عنوان پژوهشگر نمونه</h3><p>دومین همایش بین‌المللی راهبردهای تربیت معلمان پژوهنده | ۱۴۰۴</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t4.jpg" alt="تقدیرنامه ۴" loading="lazy" decoding="async"></div><figcaption><h3>کسب رتبه برتر مشترک اول در اقدام‌پژوهی</h3><p>سامانه توانبخشی شناختی نورولیا | ۱۴۰۳</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t5.jpg" alt="تقدیرنامه ۵" loading="lazy" decoding="async"></div><figcaption><h3>کسب رتبه برتر مشترک اول در روایت‌پژوهی</h3><p>موضوع: تأثیر ارتباط انسانی معلم با دانش‌آموز | ۱۴۰۳</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t9.jpg" alt="تقدیرنامه ۶" loading="lazy" decoding="async"></div><figcaption><h3>تدریس کارگاه‌های تخصصی روان‌شناسی و آموزش</h3><p>۲۵ ساعت تدریس | دومین همایش بین‌المللی راهبردهای تربیت معلمان پژوهنده | ۱۴۰۴</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t6.jpg" alt="تقدیرنامه ۷" loading="lazy" decoding="async"></div><figcaption><h3>لوح تقدیر و یادبود علمی</h3><p>دانشگاه بین‌المللی امام رضا(ع) | ۱۴۰۲</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t7.jpg" alt="تقدیرنامه ۸" loading="lazy" decoding="async"></div><figcaption><h3>جشنواره علمی جابر بن حیان</h3><p>دبستان دخترانه امام حسین (ع)</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t8.jpg" alt="تقدیرنامه ۹" loading="lazy" decoding="async"></div><figcaption><h3>عضو اصلی انجمن علمی روانشناسی</h3><p>عضو اصلی انجمن علمی روان‌شناسی | ۱۴۰۱–۱۴۰۲</p></figcaption></figure>
+      <figure class="hn"><div class="fr"><img class="z" src="t10.jpg" alt="تقدیرنامه ۱۰" loading="lazy" decoding="async"></div><figcaption><h3>تدریس کارگاه‌های تخصصی روان‌شناسی و آموزش</h3><p>۲۵ ساعت تدریس | دومین همایش بین‌المللی راهبردهای تربیت معلمان پژوهنده | ۱۴۰۴</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRL ================= -->
+<section class="sec dark d2 trl" id="trl">
+  <div class="container">
+    <div class="sh"><div class="eyebrow"></div>
+      <h2><span class="accent">TRL</span></h2>
+    </div>
+    <div class="trl-box">
+      <div class="ladder" aria-hidden="true"><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i></div>
+      <div class="trl-images">
+        <figure class="fr"><img class="z" src="trl8.jpg" alt="TRL 1" loading="lazy" decoding="async"></figure>
+        <figure class="fr"><img class="z" src="trl9.jpg" alt="TRL 2" loading="lazy" decoding="async"></figure>
+      </div>
+      <h3>ارزیابی سطح آمادگی فناوری سامانه نورولیا</h3>
+      <p>سامانه توانبخشی شناختی نورولیا | ۱۴۰۵</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================ SERVICES ================= 
+<section class="services" id="services">
+  <div class="services-bg-text"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow"></div>
+        <h2> <span class="accent">محصولات </span></h2>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🖥️</div>
+        <h3>طراحی وب UI/UX <span class="service-arrow">↗</span></h3>
+        <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <h3>طراحی اپلیکیشن موبایل <span class="service-arrow">↗</span></h3>
+        <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📊</div>
+        <h3>طراحی داشبورد <span class="service-arrow">↗</span></h3>
+        <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</p>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ================= NEUROLIA ================= -->
+<section class="sec dark nl contact-intro" id="about">
+  <div class="container">
+    <div class="ci-grid">
+      <div class="ci-img">
+        <img class="z" src="n1.jpg" alt="سامانه نورولیا" loading="lazy" decoding="async">
+        <div class="ci-cert"><span class="ic">✓</span> طراح محصول تایید شده</div>
+      </div>
+      <div class="ci-text">
+        <div class="eyebrow">(NEUROLIA) سامانه نورولیا</div>
+        <h2>سامانه نورولیا، نسل جدید ارتقاء شناختی دیجیتال <span class="accent"></span></h2>
+        <div class="chips">
+          <button class="btn" type="button">پروتکل ارتقاء شناختی</button>
+          <button class="btn" type="button">دستیار هوشمند نورولیا</button>
+          <button class="btn" type="button">سامانه مداخلات فرهنگی شناختی</button>
+          <button class="btn" type="button">تسک‌ها و بازی‌های شناختی و گزارش هوشمند</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION & WORK ================= -->
+<section class="sec paper lt edu-work" id="education">
+  <div class="container">
+    <div class="sh"><div class="eyebrow"></div>
+      <h2>سوابق تحصیلی و<span class="accent"> حرفه‌ای</span> </h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-col">
+        <h3>تحصیلات</h3>
+        <div class="tl">
+          <div class="edu-item"><div class="role">کارشناسی ارشد روان‌شناسی بالینی</div><div class="place">گرایش: روان‌شناسی بالینی</div></div>
+          <div class="edu-item"><div class="role">کارشناسی روان‌شناسی</div><div class="place">رشته: روان‌شناسی</div></div>
+        </div>
+      </div>
+      <div class="edu-col">
+        <h3>سوابق حرفه‌ای </h3>
+        <div class="tl">
+          <div class="edu-item"><div class="role">مدیر بخش علوم اعصاب</div><div class="place">مدیر بخش علوم اعصاب شرکت ایلیا پردازش شرق، مستقر در پارک علم و فناوری دانشگاه فردوسی مشهد</div></div>
+          <div class="edu-item"><div class="role">مشاور پروپوزال و پایان‌نامه</div><div class="place">مشاوره و راهنمایی دانشجویان مقاطع کارشناسی ارشد و دکتری در زمینه تدوین پروپوزال و پایان‌نامه</div></div>
+          <div class="edu-item"><div class="role">برگزاری کارگاه‌ها و دوره‌های روان‌شناسی</div><div class="place">طراحی و برگزاری کارگاه‌ها و دوره‌های آموزشی در حوزه روان‌شناسی در تیم جریان</div></div>
+          <div class="edu-item"><div class="role">فعالیت در حوزه روان‌شناسی کودک</div><div class="place">دبستان و پیش‌دبستانی بهار</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CONTACT FORM ================= -->
+<section class="sec dark contact-form-sec" id="rez">
+  <div class="container">
+    <div class="cf-grid">
+      <div class="cf-left">
+        <div class="eyebrow"></div>
+        <h2>تماس <span class="accent">با ما</span></h2>
+        <div class="cf-info">
+          <a href="mailto:fghasemifard@gmail.com"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.55 8.17 19 6.47V5.01c0-.55-.45-1-1-1h-2.7l-2.75-1.83c-.34-.22-.77-.22-1.11 0L8.69 4.01h-2.7c-.55 0-1 .45-1 1v1.46l-2.55 1.7c-.28.19-.45.5-.45.83v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-.33-.17-.65-.45-.83ZM7 6h10v4.46l-5 3.33-5-3.33zM4 20v-9.13l1.45.96 6 4c.17.11.36.17.55.17s.39-.06.55-.17l6-4 1.45-.96V20z"></path></svg></span> <span dir="ltr">fghasemifard@gmail.com</span></a>
+          <a href="https://t.me/Cognitive_Neurosciencee"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.56 3.17c-.29-.2-.67-.23-.99-.08l-17 8.01a.999.999 0 0 0 .03 1.82L8 15.28V22l5.84-4.17 4.76 2.08c.13.06.26.08.4.08.18 0 .36-.05.52-.15a.99.99 0 0 0 .48-.79l1-15c.02-.35-.14-.69-.43-.89Zm-2.47 14.34-5.21-2.28L16 9l-7.65 4.25-2.93-1.28 13.47-6.34-.79 11.89Z"></path></svg></span> <span dir="ltr">@Cognitive_Neurosciencee</span></a>
+          <a href="https://www.instagram.com/cortex_psychology"><span class="ic"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span> <span dir="ltr">cortex_psychology</span></a>
+        </div>
+      </div>
+      <form class="cf-form" onsubmit="return false;">
+        <div class="form-row">
+          <div class="form-field"><input type="text" placeholder="نام *" aria-label="نام"></div>
+          <div class="form-field"><input type="text" placeholder="نام خانوادگی *" aria-label="نام خانوادگی"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-field"><input type="email" placeholder="ایمیل *" aria-label="ایمیل"></div>
+          <div class="form-field"><input type="text" placeholder="شماره تلفن *" aria-label="شماره تلفن"></div>
+        </div>
+        <div class="form-field"><input type="text" placeholder="موضوع *" aria-label="موضوع"></div>
+        <div class="form-field"><textarea placeholder="پیام *" aria-label="پیام"></textarea></div>
+        <button class="go" type="submit">ارسال پیام ↗</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="ft">
+      <div class="footer-col">
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="#home">خانه</a></li>
+          <li><a href="#blog">رویدادهای علمی </a></li>
+          <li><a href="#projects">مقالات و ارائه‌های علمی</a></li>
+          <li><a href="#pricing">افتخارات و تقدیرنامه‌ها</a></li>
+          <li><a href="#trl">  TRL</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="#services">محصولات</a></li>
+          <li><a href="#education"> سوابق تحصیلی و حرفه‌ای</a></li>
+          <li><a href="#rez">تماس با ما</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>تماس</h4>
+        <ul class="fc">
+          <li><a class="cf-info-item" href="mailto:fghasemifard@gmail.com"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.55 8.17 19 6.47V5.01c0-.55-.45-1-1-1h-2.7l-2.75-1.83c-.34-.22-.77-.22-1.11 0L8.69 4.01h-2.7c-.55 0-1 .45-1 1v1.46l-2.55 1.7c-.28.19-.45.5-.45.83v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-.33-.17-.65-.45-.83ZM7 6h10v4.46l-5 3.33-5-3.33zM4 20v-9.13l1.45.96 6 4c.17.11.36.17.55.17s.39-.06.55-.17l6-4 1.45-.96V20z"></path></svg></span> <span dir="ltr">fghasemifard@gmail.com</span></a></li>
+          <li><a class="cf-info-item" href="https://www.instagram.com/cortex_psychology"><span class="ic"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span> <span dir="ltr">cortex_psychology</span></a></li>
+          <li><a class="cf-info-item" href="https://t.me/Cognitive_Neurosciencee"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.56 3.17c-.29-.2-.67-.23-.99-.08l-17 8.01a.999.999 0 0 0 .03 1.82L8 15.28V22l5.84-4.17 4.76 2.08c.13.06.26.08.4.08.18 0 .36-.05.52-.15a.99.99 0 0 0 .48-.79l1-15c.02-.35-.14-.69-.43-.89Zm-2.47 14.34-5.21-2.28L16 9l-7.65 4.25-2.93-1.28 13.47-6.34-.79 11.89Z"></path></svg></span> <span dir="ltr">@Cognitive_Neurosciencee</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>از آخرین اطلاعات باخبر شوید</h4>
+        <div class="newsletter nlt">
+          <input type="email" placeholder="آدرس ایمیل" aria-label="آدرس ایمیل">
+          <button type="button" aria-label="ارسال">↗</button>
+        </div>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© ۲۰۲۴ فاطمه زهرا قاسمی‌فرد. تمامی حقوق محفوظ است.</span>
+      <span><a href="#">شرایط استفاده کاربر</a><a href="#">حریم خصوصی</a></span>
+    </div>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="نمایش تصویر"><button class="x" id="lightboxClose" type="button" aria-label="بستن">✕</button><img id="lightboxImg" src="" alt=""><p></p></dialog>
+
+<script>
+(()=>{
+const d=document,$=s=>d.querySelectorAll(s);
+const burger=d.getElementById('burgerBtn'),nav=d.getElementById('mainNav'),hd=d.querySelector('header'),bar=d.querySelector('.prog');
+
+// Mobile nav
+const tg=o=>{nav.classList.toggle('mobile-open',o);burger.setAttribute('aria-expanded',o);d.body.style.overflow=o?'hidden':''};
+burger.addEventListener('click',()=>tg(!nav.classList.contains('mobile-open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))tg(false)});
+d.addEventListener('keydown',e=>{if(e.key==='Escape')tg(false)});
+
+// Active link + progress bar
+const secs=$('section[id]'),links=$('#mainNav a');let busy=false;
+const upd=()=>{busy=false;const y=scrollY;let cur='';
+  secs.forEach(s=>{if(y>=s.offsetTop-160)cur=s.id});
+  links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+cur));
+  bar.style.transform='scaleX('+(y/((d.documentElement.scrollHeight-innerHeight)||1))+')';
+  hd.classList.toggle('sc',y>40)};
+addEventListener('scroll',()=>{if(!busy){busy=true;requestAnimationFrame(upd)}},{passive:true});upd();
+
+// Reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -5% 0px'});
+$('.hero-text>*,.portrait,.sh,.ev,.pub,.hn,.trl-box,.sv,.edu-col,.ci-grid>*,.cf-grid>*').forEach((el,i)=>{el.classList.add('rv');el.style.setProperty('--d',(i%3)*.08+'s');io.observe(el)});
+
+// Image lightbox
+const lb=d.getElementById('lightbox'),li=d.getElementById('lightboxImg'),lc=lb.querySelector('p');
+$('img.z').forEach(im=>{
+  const h=im.closest('article,.hn,.trl-box')?.querySelector('h3'),t=h?h.textContent.trim():im.alt;
+  if(!im.alt)im.alt=t;
+  im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','بزرگ‌نمایی تصویر: '+t);
+  const open=()=>{li.src=im.currentSrc||im.src;li.alt=im.alt;lc.textContent=t;lb.showModal()};
+  im.addEventListener('click',open);
+  im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+});
+lb.addEventListener('click',e=>{if(e.target!==li)lb.close()});
+
+})();
+</script>
+</body>
+</html>
